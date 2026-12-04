@@ -246,6 +246,9 @@ h2.title::after { content: ""; display: block; width: 56px; height: 3px; margin:
   border: 6px solid rgba(229, 233, 240, .15); box-shadow: 0 0 0 1px rgba(34, 211, 238, .4), 0 12px 40px rgba(34, 211, 238, .2);
 }
 
+.avatar { overflow: hidden; padding: 0; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+
 /* Mon Profil */
 .card-title { display: flex; align-items: center; gap: 10px; color: var(--accent); font-size: 1.15rem; margin-bottom: 14px; }
 .card-title svg { width: 22px; height: 22px; flex-shrink: 0; }
